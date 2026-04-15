@@ -1,0 +1,25 @@
+.categories-title {
+  color: #e91e63;
+  background-color: #e6cf74;
+  padding: 10px;
+}
+
+.category-card {
+  border: 2px solid #ff5c8a;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.category-card:hover {
+  transform: scale(1.05);
+}
+
+.category-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-weight: bold;
+}

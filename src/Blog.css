@@ -1,0 +1,7 @@
+.blog-card {
+  transition: 0.3s;
+}
+
+.blog-card:hover {
+  transform: translateY(-8px);
+}
